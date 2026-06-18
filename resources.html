@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | Laura Kibidi Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .res-header { padding-top: 120px; padding-bottom: 40px; text-align: center; background-color: var(--gray-100); }
+        .res-list { margin-top: 40px; display: flex; flex-direction: column; gap: 20px; }
+        .res-item { background: var(--bg-white); padding: 25px; border-radius: 10px; display: flex; align-items: center; gap: 20px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
+        .res-icon { font-size: 2rem; color: var(--secondary-color); }
+        .res-text h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .res-text p { color: var(--text-muted); font-size: 0.95rem; }
+        .btn-download { margin-left: auto; padding: 8px 16px; background-color: var(--primary-color); color: white; border-radius: 5px; font-weight: 600; }
+        .btn-download:hover { background-color: var(--secondary-color); color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Laura Kibidi.</div>
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="resources.html" style="color: var(--primary-color);">Resources</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="res-header">
+        <div class="container">
+            <h1>Mental Health Resources & Publications</h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Downloadable guides, research abstracts, and psychoeducation materials for community use.</p>
+        </div>
+    </div>
+
+    <section class="container" style="min-height: 50vh;">
+        <div class="res-list">
+            <div class="res-item">
+                <div class="res-icon"><i class="fas fa-file-pdf"></i></div>
+                <div class="res-text">
+                    <h3>Guide to Psychological First Aid</h3>
+                    <p>A comprehensive overview for community workers on delivering immediate support.</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a>
+            </div>
+
+            <div class="res-item">
+                <div class="res-icon"><i class="fas fa-book"></i></div>
+                <div class="res-text">
+                    <h3>CBT Techniques for Anxiety</h3>
+                    <p>Psychoeducational worksheet for managing acute anxiety symptoms.</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a>
+            </div>
+
+            <div class="res-item">
+                <div class="res-icon"><i class="fas fa-link"></i></div>
+                <div class="res-text">
+                    <h3>National Mental Health Helplines (Kenya)</h3>
+                    <p>Directory of emergency contacts, counseling centers, and support groups.</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-external-link-alt"></i> View Links</a>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 60px;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Laura Kibidi. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
